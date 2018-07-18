@@ -14,3 +14,5 @@ category: dojos
 ---
 Escribe aquí el contenido del artículo...
 ```
+
+Una vez finalizado, realiza una Pull Request para que se publique el contenido en la web del proyecto.
