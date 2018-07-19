@@ -9,3 +9,7 @@ Una característica que define a Jekyll es que en lugar de utilizar bases de dat
 Jekyll es el motor de GitHub Pages, una funcionalidad de GitHub que permite a los usuarios hospedar sitios web desde sus repositorios del propio GitHub.
 
 Dicho de otro modo, **podemos tener un alojamiento web gratuito** haciendo uso de la plataforma de GitHub.
+
+---
+
+Se ha creado el apartado para desarrolladores y para editores de contenido.
