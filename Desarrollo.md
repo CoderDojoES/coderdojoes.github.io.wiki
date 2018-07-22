@@ -9,3 +9,7 @@ $ git clone https://github.com/CoderDojoES/coderdojoes.github.io
 $ bundle install
 $ bundle exec jekyll serve
 ```
+
+### Enlaces de interés
+
+- https://devhints.io/jekyll
