@@ -11,10 +11,21 @@ A continuación, deberás añadir nu nuevo archivo dentro de la carpeta _post, d
 ```sh
 ---
 layout: post
-title:  "El título"
 category: dojos
+
+# Propiedades del artículo
+intro_title:  CoderDojo Murcia
+intro_image: /images/dojos/coderdojo-murcia.png
+intro_desc: Club gratuito de programación y robótica en Murcia organizado por la Asociación Programo Ergo Sum.
 ---
-Escribe aquí el contenido del artículo...
+
+# Título del artículo
+
+Escribe aquí los párrafos del artículo.
+
+![](/images/dojos/nombre-imagen.jpg)
 ```
+
+Fíjate que para añadir las imágenes, deberás subirlas dentro de la carpeta ```/images/dojos```. 
 
 Una vez finalizado, realiza una Pull Request para que se publique el contenido en la web del proyecto.
