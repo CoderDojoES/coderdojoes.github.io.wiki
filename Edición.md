@@ -16,7 +16,7 @@ category: dojos
 # Propiedades del artículo
 intro_title:  CoderDojo Murcia
 intro_image: /images/dojos/coderdojo-murcia.png
-intro_desc: Club gratuito de programación y robótica en Murcia organizado por la Asociación Programo Ergo Sum.
+intro_desc: Este es el texto de introducción del artículo máximo 140 caracteres.
 ---
 
 # Título del artículo
