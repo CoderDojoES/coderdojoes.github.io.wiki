@@ -10,6 +10,14 @@ $ bundle install
 $ bundle exec jekyll serve
 ```
 
+También puedes clonar el repositorio y ejecutar la aplicación mediante un entorno de desarrollo dockerizado.
+
+```sh
+$ git clone https://github.com/CoderDojoES/coderdojoes.github.io
+$ docker-compose build
+$ docker-compose up -d
+```
+
 ### Enlaces de interés
 
 - https://devhints.io/jekyll
